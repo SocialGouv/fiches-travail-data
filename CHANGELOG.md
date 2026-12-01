@@ -1,3 +1,10 @@
+# [4.1377.0](https://github.com/SocialGouv/fiches-travail-data/compare/v4.1376.0...v4.1377.0) (2026-12-01)
+
+
+### Features
+
+* **data:** 20261201_0941 update ([48dd6da](https://github.com/SocialGouv/fiches-travail-data/commit/48dd6daa74a014f41622a69a1003f5182530cf06))
+
 # [4.1376.0](https://github.com/SocialGouv/fiches-travail-data/compare/v4.1375.0...v4.1376.0) (2026-11-30)
 
 
